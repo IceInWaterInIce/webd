@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Prasoon Tripathi</title>
+    <style>
+        /* IMPORT ALL COMMON STYLES FROM index.html (NAVBAR) */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        
+        /* SAME NAVBAR STYLES */
+        .navbar { background: linear-gradient(135deg, #667eea, #764ba2); padding: 1rem 0; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+        .logo { color: white; font-size: 1.8em; font-weight: bold; }
+        .nav-menu { display: flex; list-style: none; gap: 2rem; }
+        .nav-menu a { color: white; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        .nav-menu a:hover { color: #ffd700; }
+        
+        /* ABOUT PAGE CONTENT */
+        .about-container {
+            max-width: 1200px;
+            margin: 90px auto 0; /* Account for fixed navbar */
+            padding: 50px 20px;
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+        .profile-section {
+            flex: 1;
+            text-align: center;
+        }
+        .profile-img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 5px solid #667eea;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+        .about-content {
+            flex: 1.5;
+            font-size: 1.1em;
+        }
+        .about-content h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .about-container { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <!-- COMMON NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Prasoon Tripathi</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ABOUT SECTION USING FLEXBOX -->
+    <div class="about-container">
+        <div class="profile-section">
+            <img src="portfolio/image/photo_2025-12-09_15-45-58.jpg" alt="Profile Picture">
+        </div>
+        <div class="about-content">
+            <h1>About Me</h1>
+            <p>I'm a passionate Computer Science student with a good foundation in web development technologies including HTML, CSS.</p>
+            <p>Currently pursuing B.Tech in CSE(AI&ML), I specialize in creating responsive websites and modern web applications. I love solving complex problems and building user-friendly interfaces.</p>
+            <p>Active member of college coding club and participated in multiple hackathons. Always eager to learn new technologies and contribute to open-source projects.</p>
+            <p>When not coding, I enjoy playing chess, reading tech blogs, and exploring new programming paradigms.</p>
+        </div>
+    </div>
+</body>
+</html>
